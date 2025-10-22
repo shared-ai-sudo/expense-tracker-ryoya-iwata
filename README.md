@@ -4,6 +4,8 @@
 HTML / CSS / JavaScript で作成しており、データはブラウザ内の **localStorage** に保存されます。  
 サーバーやインターネット接続は不要です。
 
+👉 [アプリを開く](https://shared-ai-sudo.github.io/expense-tracker-ryoya-iwata/)
+
 ---
 
 ## 🎯 アプリの目的
